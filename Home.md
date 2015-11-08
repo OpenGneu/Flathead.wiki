@@ -8,6 +8,8 @@ With version 2.1, Flathead has been an MIT, open sourced application.
 ## Getting Started
 I am not going to lie to you, Flathead is not currently the most friendly framework around, but hopefully it will become more reasonable for novices. 
 
+When you are ready to get started with building the project for your own projects, please refer to the [Readme.md](https://github.com/OpenGneu/Flathead/blob/master/changelog.md) file in the repo. 
+
 ### Sample Projects
 First things first, These are a few of the sample projects that will help with getting things going, highlighting the binding and how to better use it on your platform. 
 
