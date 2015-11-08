@@ -20,7 +20,7 @@ You can set all standard types using this functionality. They correspond to bool
 ## Exposing Functions
 To make the most use of the library I have to share a minor annoyance that C++ - **Member Function Pointers are nonsense and come with lots of compiler specific complication**. What this means is two fold: 
 1. I wont be implementing them
-2. They are insane to maintain across platform. 
+2. They are insane to maintain across platforms. 
 
 But that doesn't actually slow us down much.
 
