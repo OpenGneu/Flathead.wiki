@@ -1,3 +1,4 @@
+# Exposing Instances of C++ Objects
 There are many reasons to look into exposing objects - but mainly because you want to take a C++ instance and work with it on the JS side. 
 
 Flathead allows you to expose instances to JS via the Object::New method, as follows: 
@@ -63,7 +64,22 @@ Passed into this static method was a CallbackInfo object reference. It provides 
 
 This static method knows about our object type, how to cast from its internal `void*` representation and knows how to get to its variables. This is the same mechanism used to expose other predefined types. When the methods are within the same class they can gain access to the internal/private methods and variables to make your lives more or less insane. 
 
+You can read more about this on [StackOverflow - Class Methods](http://stackoverflow.com/questions/1485983/calling-c-class-methods-via-a-function-pointer).
+
+### Global Functions
+As you may expect, you can set global functions in the same way:
+
+    Function *pJSFunction = Function::New("DoIt", &MyObject::DoIt);
+
+Which is in turn exposed for JS as follows:
+
+    (function () {
+        "use strict";
+
+        DoIt();
+    })();
+
 Notes: 
-* All objects exposed in this fashion are added to the global context. 
-
-
+* All named objects and functions are created in the global context. 
+* All exposed methods must be public and static. [SO](http://stackoverflow.com/questions/1485983/calling-c-class-methods-via-a-function-pointer)
+* For more examples of how to use objects, you can refer to the Flathead Unit Tests [GH](https://github.com/OpenGneu/Flathead/blob/master/test/Flathead/Fixtures/Types/ObjectTests.cpp)
