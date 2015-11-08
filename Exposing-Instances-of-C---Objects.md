@@ -1,5 +1,3 @@
-
-# Exposing Instances of C++ Objects
 There are many reasons to look into exposing objects - but mainly because you want to take a C++ instance and work with it on the JS side. 
 
 Flathead allows you to expose instances to JS via the Object::New method, as follows: 
